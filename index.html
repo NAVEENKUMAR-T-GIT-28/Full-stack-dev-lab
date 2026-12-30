@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form id="myForm">
+
+        Student Name:
+        <input type="text" id="name">
+        <span id="nameError"></span>
+        <br><br>
+
+        Register Number:
+        <input type="text" id="regno">
+        <span id="regError"></span>
+        <br><br>
+
+        Email Address:
+        <input type="email" id="email">
+        <span id="emailError"></span>
+        <br><br>
+
+        Mobile Number:
+        <input type="tel" id="mobile">
+        <span id="mobileError"></span>
+        <br><br>
+
+        Department:
+        <select id="department">
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+            <option>IT</option>
+        </select>
+        <span id="deptError"></span>
+        <br><br>
+
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <span id="genderError"></span>
+        <br><br>
+
+        Password:
+        <input type="password" id="password">
+        <span id="passError"></span>
+        <br><br>
+
+        Confirm Password:
+        <input type="password" id="confirm">
+        <span id="confirmError"></span>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset" onclick="clearMessages()">Reset</button>
+
+    </form>
+
+    <h3 id="success"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

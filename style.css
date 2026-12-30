@@ -1,0 +1,51 @@
+
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+}
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+input, select {
+    padding: 5px;
+    margin-top: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+span {
+    color: red;
+    font-size: 12px;
+}
+
+#success {
+    color: green;
+}
+
+@media (max-width: 450px) {
+    form {
+        width: 85%;
+    }
+}
